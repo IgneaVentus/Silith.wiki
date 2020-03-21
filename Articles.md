@@ -1,4 +1,3 @@
-# Articles #
 To edit articles, head to your data file and open it in any editor
 
 ## Structure ##
