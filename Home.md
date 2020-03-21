@@ -1,7 +1,7 @@
-Welcome to Silith wiki, where you will find all informations about editing it's data file!
+Welcome to Silith wiki, where you will find all informations about editing it's content!
 
 ## Localisation ##
-You can find data file in /src/data. It's name data.json. You can edit it with anything, even notepad.
+You can find data file in /src/data. It's named data.json. You can edit it with anything, even notepad.
 
 ## Loading data from datafile ##
 To load data, you need [Node Package Manager](https://www.npmjs.com/).
