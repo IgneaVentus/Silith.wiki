@@ -16,3 +16,5 @@ After first upload, all you need to reupload after changing data is `./bin/app.j
 [[Carousel images]]
 
 [[Contact data]]
+
+[[Address]]
